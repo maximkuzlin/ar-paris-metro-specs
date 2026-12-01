@@ -1,0 +1,83 @@
+- !<AssetImportMetadata/895d5b47-9859-47d3-9624-74c6c54339c3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f853501b-bf80-46dc-87b1-552d930456c7
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f853501b-bf80-46dc-87b1-552d930456c7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0dde42b4-e46b-4561-b6f9-58064056e090
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0dde42b4-e46b-4561-b6f9-58064056e090>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 191f5af0-60f9-4a16-8f2d-21a53ec0984b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    carBody: false
+    carMaterial: false
+    carRunningGear: false
+    demoRushHour: false
+    departureBoard: false
+    locationSource: false
+    panoramaMaterial: false
+    previewLocation: false
+    primApiKey: false
+    railMaterial: false
+    showPreviewPanorama: false
+    stationLabelDistanceMeters: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - railMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      carBody: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      carMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      carRunningGear: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      panoramaMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      showPreviewPanorama: true
+      previewLocation: reaumur
+      stationLabelDistanceMeters: !<float> 120.000000
+      locationSource: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      departureBoard: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      demoRushHour: false
+      primApiKey: ""
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Material railMaterial
+    - // @input Asset.RenderMesh carBody
+    - // @input Asset.Material carMaterial
+    - // @input Asset.RenderMesh carRunningGear
+    - // @input Asset.Material panoramaMaterial
+    - // @input bool showPreviewPanorama = true
+    - '// @input string previewLocation = "reaumur" {"widget":"combobox", "values":[{"label":"Réaumur–Sébastopol", "value":"reaumur"}, {"label":"Les Halles", "value":"halles"}, {"label":"Champ de Mars–Tour Eiffel", "value":"eiffel"}]}'
+    - '// @input float stationLabelDistanceMeters = 120 {"label":"Station Label Distance (m)", "widget":"slider", "min":15, "max":500, "step":1}'
+    - // @input Component.ScriptComponent locationSource
+    - // @input SceneObject cameraObject
+    - // @input AssignableType_1 departureBoard
+    - '// @input bool demoRushHour = true {"label":"Demo Rush-Hour Traffic (Debug)", "hint":"Runs with simulated arrivals. Turn off to enter your own Île-de-France Mobilités PRIM API token for live arrivals."}'
+    - '// @input string primApiKey {"label":"IDFM PRIM API KEY", "hint":"For Métro and RER arrivals, sign in at prim.iledefrance-mobilites.fr. In your personal menu, open My authentication tokens, select API, and generate a token. Paste the token here.", "showIf":"demoRushHour", "showIfValue":false}'

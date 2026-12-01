@@ -1,0 +1,167 @@
+- !<ObjectPrefab/efad0e85-9857-4bb5-b169-c728451e080f>
+  PackagePath: ""
+  objects:
+    - !<own> 9de30586-2b92-460d-a645-db3d535b1fec
+  LazyLoading: false
+  RetainAssets: true
+  PreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/21e7e585-6304-412e-bfda-4c01917da1b7>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> aa76dcb6-3f88-41ec-afa8-68038a1c3c70
+  Components:
+    []
+- !<SceneObject/4a1fb970-5d17-422b-a868-f0599a2aa7d2>
+  PrefabRemaps:
+    []
+  Name: MetroCarRunningGear
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7d5aedda-a0eb-4a38-9069-217f5192e811
+- !<SceneObject/5625aab1-45f7-4381-891f-6479f0269744>
+  PrefabRemaps:
+    []
+  Name: MetroCarBody
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b168f01f-7063-4044-91c6-600ebe734eb1
+- !<RenderMeshVisual/7d5aedda-a0eb-4a38-9069-217f5192e811>
+  PrefabRemaps:
+    []
+  Name: MetroCar_Scratch_Mesh.003
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1703e593-ee62-4e48-91ed-952c558af915
+  Mesh: !<reference> da3bad1d-6326-4d92-880b-73031d14772a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9de30586-2b92-460d-a645-db3d535b1fec>
+  PrefabRemaps:
+    - 21e7e585-6304-412e-bfda-4c01917da1b7: 21e7e585-6304-412e-4025-b3fe6e825e48
+    - 4a1fb970-5d17-422b-a868-f0599a2aa7d2: 4a1fb970-5d17-422b-5797-0fa665d5582d
+    - 5625aab1-45f7-4381-891f-6479f0269744: 5625aab1-45f7-4381-76e0-9b860fd968bb
+    - 7d5aedda-a0eb-4a38-9069-217f5192e811: 7d5aedda-a0eb-4a38-6f96-de80ae6d17ee
+    - 9de30586-2b92-460d-a645-db3d535b1fec: 9de30586-2b92-460d-59ba-24c2aca4e013
+    - a2cad27d-19a5-40c6-8804-1c15773beaed: a2cad27d-19a5-40c6-77fb-e3ea88c41512
+    - a4ebad2e-f29e-4b19-9580-7bfd4d5349f2: a4ebad2e-f29e-4b19-6a7f-8402b2acb60d
+    - aa76dcb6-3f88-41ec-afa8-68038a1c3c70: aa76dcb6-3f88-41ec-5057-97fc75e3c38f
+    - b168f01f-7063-4044-91c6-600ebe734eb1: b168f01f-7063-4044-6e39-9ff1418cb14e
+  Name: ParisMetroCar
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 21e7e585-6304-412e-bfda-4c01917da1b7
+  Components:
+    []
+- !<SceneObject/a2cad27d-19a5-40c6-8804-1c15773beaed>
+  PrefabRemaps:
+    []
+  Name: MetroCarLights
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a4ebad2e-f29e-4b19-9580-7bfd4d5349f2
+- !<RenderMeshVisual/a4ebad2e-f29e-4b19-9580-7bfd4d5349f2>
+  PrefabRemaps:
+    []
+  Name: MetroCar_Scratch_Mesh.004
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e03c5c6a-1815-4a4e-bb4c-2081df213c2f
+  Mesh: !<reference> 1e004be5-ba90-456e-9e73-f168f98b21b1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/aa76dcb6-3f88-41ec-afa8-68038a1c3c70>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5625aab1-45f7-4381-891f-6479f0269744
+    - !<own> a2cad27d-19a5-40c6-8804-1c15773beaed
+    - !<own> 4a1fb970-5d17-422b-a868-f0599a2aa7d2
+  Components:
+    []
+- !<RenderMeshVisual/b168f01f-7063-4044-91c6-600ebe734eb1>
+  PrefabRemaps:
+    []
+  Name: MetroCar_Scratch_Mesh.002
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b4d70164-549b-4915-b28f-6cd03e4c6aa2
+  Mesh: !<reference> 07cba2a1-bc14-4bf5-a235-90c309571b2d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
